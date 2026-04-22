@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Čebelji Zidaki</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="main-container">
+        <div class="panel left-panel">
+            <h2>Statistika</h2>
+            <div class="stat-item">Točke: <strong id="score">0</strong></div>
+            <div class="stat-item">Čas: <strong id="timer">0</strong> s</div>
+            <div class="stat-item">Rekord točk: <strong id="best-score">0</strong></div>
+            <div class="stat-item">Najboljši čas: <strong id="best-time">-</strong></div>
+            <div class="stat-item">Zadnje točke: <strong id="last-score">0</strong></div>
+            <div class="stat-item">Zadnji čas: <strong id="last-time">0</strong></div>
+        </div>
+
+        <div class="panel center-panel">
+            <h1>Čebelji Panji</h1>
+            <div class="hud">
+                <div>Točke: <span id="score-top">0</span></div>
+                <div>Čas: <span id="timer-top">0</span> s</div>
+            </div>
+            <canvas id="gameCanvas" width="520" height="520"></canvas>
+        </div>
+
+        <div class="panel right-panel">
+            <h2>Meni</h2>
+            <div class="button-box">
+                <div class="difficulty-wrap">
+                    <label for="difficultySelect">Težavnost</label>
+                    <select id="difficultySelect">
+                        <option value="lahko">Lahko</option>
+                        <option value="srednje" selected>Srednje</option>
+                        <option value="tezko">Težko</option>
+                    </select>
+                </div>
+                <button id="start-btn">Začni igro</button>
+                <button id="pause-btn" disabled>Pavza</button>
+                <button id="restart-btn">Ponovni začetek</button>
+                <button id="instructions-btn">Navodila</button>
+                <button id="reset-records-btn">Počisti rekorde</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="jscebele.js"></script>
+</body>
+</html>

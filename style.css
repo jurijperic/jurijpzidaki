@@ -1,0 +1,207 @@
+@font-face {
+    font-family: 'MedievalSharpCustom';
+    src: url("MedievalSharp-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'MedievalSharpCustom', sans-serif !important;
+}
+
+body {
+    color: #fff8e7;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin: 0;
+    padding: 20px 10px;
+    min-height: 100vh;
+    background-image: url("travnik.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.swal2-popup,
+.swal2-title,
+.swal2-html-container,
+.swal2-confirm,
+.swal2-styled,
+input,
+button,
+select,
+option,
+label,
+div,
+span,
+strong,
+h1,
+h2,
+p {
+    font-family: 'MedievalSharpCustom', sans-serif !important;
+}
+
+#main-container {
+    width: 100%;
+    max-width: 1020px;
+    min-height: 640px;
+    display: flex;
+    align-items: stretch;
+    gap: 16px;
+    background: rgba(143, 82, 20, 0.95);
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+}
+
+.panel {
+    background: rgba(181, 109, 28, 0.95);
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: inset 0 0 0 2px rgba(255, 210, 90, 0.15);
+}
+
+.left-panel,
+.right-panel {
+    width: 210px;
+    flex-shrink: 0;
+}
+
+.center-panel {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+h1 {
+    margin: 0 0 14px 0;
+    color: #ffe082;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+h2 {
+    margin: 0 0 14px 0;
+    color: #ffe082;
+    text-align: center;
+    font-size: 1.35rem;
+}
+
+.stat-item {
+    margin-bottom: 10px;
+    padding: 12px;
+    background: rgba(120, 67, 14, 0.95);
+    border-radius: 8px;
+    font-size: 1rem;
+    line-height: 1.4;
+    color: #fff8e7;
+}
+
+.hud {
+    width: 100%;
+    max-width: 520px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 14px;
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: #fff3cd;
+}
+
+canvas {
+    width: 100%;
+    max-width: 520px;
+    aspect-ratio: 1 / 1;
+    border-radius: 8px;
+    box-shadow: inset 0 0 12px rgba(0,0,0,0.12);
+    display: block;
+    margin: 0 auto;
+    background-image: url("panj.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(255, 248, 220, 0.75);
+    background-blend-mode: lighten;
+}
+
+.button-box {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+}
+
+.difficulty-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.difficulty-wrap label {
+    font-weight: bold;
+    color: #fff3cd;
+    font-size: 0.95rem;
+}
+
+select,
+button,
+option {
+    width: 100%;
+    padding: 12px 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #5a3b00;
+    background: #f1c40f;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+select:hover,
+button:hover {
+    background: #ffd54f;
+}
+
+button:disabled {
+    background: #d7c27a;
+    color: #7a6a39;
+    cursor: not-allowed;
+}
+
+@media (max-width: 1050px) {
+    #main-container {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+    }
+
+    .left-panel,
+    .right-panel {
+        width: 100%;
+        max-width: 520px;
+    }
+
+    .left-panel {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    .stat-item {
+        flex: 1 1 calc(33% - 10px);
+        margin-bottom: 0;
+    }
+}
